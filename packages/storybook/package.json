@@ -1,0 +1,27 @@
+{
+  "name": "@repo/ui",
+  "private": true,
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "@repo/component": "workspace:*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "8.6.18",
+    "@storybook/addon-essentials": "8.6.18",
+    "@storybook/addon-interactions": "8.6.18",
+    "@storybook/addon-webpack5-compiler-swc": "^2.0.1",
+    "@storybook/react": "8.6.18",
+    "@storybook/react-webpack5": "8.6.18",
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "next": "^14.2.0",
+    "storybook": "8.6.18",
+    "typescript": "^5.5.4"
+  }
+}

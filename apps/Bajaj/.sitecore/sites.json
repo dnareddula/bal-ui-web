@@ -1,0 +1,22 @@
+[
+  {
+    "name": "xmcloudcontentsdk",
+    "hostName": "*",
+    "language": "en"
+  },
+  {
+    "name": "xmcloudcontentsdk",
+    "hostName": "xm-cloud-content-sdk.vercel.app",
+    "language": "en"
+  },
+  {
+    "name": "site1",
+    "hostName": "xm-cloud-content-sdk.vercel.app.my",
+    "language": "en"
+  },
+  {
+    "name": "site2",
+    "hostName": "xm-cloud-content-sdk.vercel.app.eg",
+    "language": "en"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "start": {
+      "cache": false,
+      "persistent": true
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**"]
+    },
+     "sitecore-tools:build": { "outputs": [".sitecore/**"] },
+    "sitecore-tools:generate-map": { "outputs": [".sitecore/component-map.ts", ".sitecore/component-map.client.ts"] }
+  }
+}
